@@ -40,7 +40,7 @@ jobs:
   # Build job - runs on all triggers
   build:
     name: Build Docs Site
-    runs-on: ubuntu-latest
+    runs-on: arc-freshtrack-pro
 
     steps:
       - name: Checkout repository
@@ -99,7 +99,7 @@ jobs:
   # Uses GitHub Pages Actions deployment (not gh-pages branch push)
   deploy:
     name: Deploy to GitHub Pages
-    runs-on: ubuntu-latest
+    runs-on: arc-freshtrack-pro
     needs: build
     if: |
       (github.event_name == 'push' && github.ref == 'refs/heads/main') ||

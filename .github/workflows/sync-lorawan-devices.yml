@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   sync-submodule:
-    runs-on: ubuntu-latest
+    runs-on: arc-freshtrack-pro
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
