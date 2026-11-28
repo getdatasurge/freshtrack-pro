@@ -1,4 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+/* Astryx: layered (reset, astryx-base, astryx-theme); Tailwind v3 output is unlayered and keeps precedence. */
+@import '@astryxdesign/core/reset.css';
+@import '@astryxdesign/core/astryx.css';
 
 @tailwind base;
 @tailwind components;
