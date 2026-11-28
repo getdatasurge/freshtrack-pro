@@ -39,7 +39,7 @@ permissions:
 jobs:
   release:
     name: Release Documentation
-    runs-on: ubuntu-latest
+    runs-on: arc-freshtrack-pro
 
     environment:
       name: github-pages
